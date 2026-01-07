@@ -1,0 +1,134 @@
+.about-block{
+    width: 100%;
+    height: 800px;
+    background: linear-gradient(to right, #FFFFFF 50%, #ECF2FE 50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-title{
+    font-size: 2.8em;
+    margin-top: 150px;
+    margin-left: -950px;
+    margin-bottom: 50px;
+
+}
+
+.about-container{
+    width: 1220px;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.about-card{
+    width: 400px;
+    height: 400px;
+    background-color: hwb(0 100% 0%);
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    border: 2px solid rgb(244, 240, 240);
+}
+
+.card-button-icon{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: #FFBBA5;
+    margin-top: 40px;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    color:#FF815A;
+}
+
+.text-card-about{
+    color: black;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.para-card-about{
+    font-size: 1.1em;
+    margin-left: 30px;
+    margin-right: 20px;
+    color: #959191;
+}
+
+.text-h3{
+    color: #FF815A;
+    margin-left: 30px;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-card:hover{
+    background-color:#273450;
+}
+
+.about-card:hover .card-button-icon {
+    background-color: #FF815A;
+    color: #ECF2FE;
+}
+
+.about-card:hover .text-card-about{
+    color: #FFFFFF;
+}
+
+
+@media screen and (max-width: 790px) {
+
+    .about-block{
+        width: 790px;
+        height: 400px;
+        justify-content: center;
+    }
+    
+    .about-title{
+        font-size: 2em;
+        margin-top: 0;
+        margin-left: -450px;
+    
+    }
+    
+    .about-container{
+        width: 650px;
+        height: 200px;
+    }
+    
+    .about-card{
+        width: 200px;
+        height: 200px;
+    }
+    
+    .card-button-icon{
+        width: 25px;
+        height: 25px;
+        margin-top: 10px;
+        font-size: 1.5em;
+    }
+    
+    .text-card-about{
+        margin-top: 20px;
+        margin-left: 30px;
+        font-size: 1em;
+        margin-bottom: 0;
+    }
+    
+    .para-card-about{
+        font-size: 0.5em;
+    }
+    
+    .text-h3{
+        margin-left: 30px;
+        margin-top: 0;
+    }
+    }

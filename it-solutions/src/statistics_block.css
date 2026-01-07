@@ -1,0 +1,120 @@
+.statistics-block{
+    width: 100%;
+    height: 500px;
+    background-color: #273450;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-statistics{
+    font-size: 3em;
+    color: white;
+}
+
+.para-statistics{
+    margin-top: 0;
+    margin-bottom: 0;
+    color: #ECF2FE;
+}
+
+.milestone-container{
+    width: 820px;
+    height: 120px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.milestone-card-left{
+    width: 50%;
+    height: 100%;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #FF815A;
+}
+
+.side-pad-l{
+    height: 60%;
+    width: 10px;
+    background-color: #FF815A;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.card-num-l{
+    font-size: 3em;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+
+.milestone-image-l{
+    width: 45%;
+    height: 90%;
+    background-color: #ECF2FE;
+    border-radius: 10px;
+    margin-left: 30px;
+}
+
+.milestone-card-right{
+    width: 50%;
+    height: 100%;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    flex-direction:row-reverse;
+    align-items: center;
+    color: #FF815A;
+}
+
+.side-pad-r{
+    height: 60%;
+    width: 10px;
+    background-color: #FF815A;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.card-num-r{
+    font-size: 3em;
+    margin-right: 30px;
+    margin-left: 20px;
+}
+
+.milestone-image-r{
+    width: 45%;
+    height: 90%;
+    background-color: #ECF2FE;
+    border-radius: 10px;
+    margin-right: 28px;
+}
+
+@media screen and (max-width: 790px) {
+
+    .statistics-block{
+        width: 790px;
+        height: 400px;
+    }
+    
+    .title-statistics{
+        font-size: 2em;
+        color: white;
+    }
+    
+    .para-statistics{
+        margin-top: 0;
+        margin-bottom: 0;
+        color: #ECF2FE;
+        font-size: 0.8em;
+    }
+    
+    .milestone-container{
+        width: 600px;
+    }
+
+    
+
+}

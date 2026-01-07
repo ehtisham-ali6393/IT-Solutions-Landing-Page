@@ -1,0 +1,135 @@
+.teams-block {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .header-container-teams {
+    width: 90%;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .title-header-teams {
+    font-size: 2.5em;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 30px;
+  }
+  
+  .button-container-teams {
+    height: 40px;
+    width: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .button-box {
+    width: 40px;
+    height: 40px;
+    background-color: #ECF2FE;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .button-box:hover {
+    background-color: #273450;
+    color: #ECF2FE;
+  }
+  
+  .card-container-teams-wrapper {
+    width: 1300px; /* Adjust this width to fit the number of visible cards */
+    overflow: hidden;
+    margin-top: 60px;
+  }
+  
+  .card-container-teams {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .card-box-teams {
+    height: 280px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .card-box-top {
+    width: 280px;
+    height: 220px;
+    background-color: #273450;
+  }
+  
+  .card-box-lower {
+    width: 280px;
+    height: 80px;
+    background-color: #ECF2FE;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .text-lower {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 20px;
+    color: #FF815A;
+  }
+  
+  .para-lower {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 20px;
+    font-size: 0.8em;
+    color: #666666;
+  }
+
+
+  @media screen and (max-width: 790px) {
+  
+    .teams-block {
+      width: 790px;
+      height: 400px;
+    }
+
+    .card-box-teams {
+      height: 240px;
+      width: 260px;
+    }
+    
+    .card-box-top {
+      width: 240px;
+      height: 180px;
+    }
+    
+    .card-box-lower {
+      width: 240px;
+      height: 60px;
+    }
+
+    .text-lower {
+      font-size: 1.2em;
+    }
+    
+    .para-lower {
+      font-size: 0.6em;
+    }
+  
+    .title-header-teams{
+      font-size: 2em;
+    }
+    
+
+
+  }

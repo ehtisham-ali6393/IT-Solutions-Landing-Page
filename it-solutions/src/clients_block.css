@@ -1,0 +1,109 @@
+.clients-block{
+    width: 100%;
+    height: 300px;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+}
+
+.clients-container{
+    width: 80%;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.clients-container-box-left{
+    width: 40%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clients-container-box-right{
+    width: 60%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title-clients{
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.milestone-clients-container{
+    width: 450px;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    margin-top: 60px;
+}
+
+.milestone-box{
+    width: 150px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333333;
+
+}
+
+.milestone-box:hover{
+    color: #FF815A;
+    cursor: pointer;
+}
+
+.text-box{
+    font-size: 2.7em;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.para-box{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.para-lorem{
+    font-size: 0.7em;
+    color: #666666;
+}
+
+.para-footer{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 0.8em;
+    font-weight: 500;
+    margin-left: -315px;
+    color: #FF815A;
+    text-decoration: 3px underline;
+}
+
+
+@media screen and (max-width: 790px) {
+
+    .clients-block{
+        width: 790px;
+    }
+    
+    .title-clients{
+        font-size: 2em;
+        margin-left: -60px;
+        margin-right: 20px;
+    }
+
+    .text-box{
+        font-size: 2em;
+        margin-top: 20px;
+    }
+}
